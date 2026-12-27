@@ -1,0 +1,60 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local
+*.pem
+*.key
+*.p12
+
+# Build outputs and generated artifacts
+/build/
+/build-*/
+/out/
+/dist/
+/target/
+/artifacts/
+/iso/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.o
+*.obj
+*.so
+*.a
+*.iso
+*.img
+*.qcow2
+*.AppImage
+*.deb
+*.log
+
+# Qt / QML
+*.qmlc
+*.jsc
+*.qrc.depends
+*.pro.user*
+*.creator.user*
+.qt/
+
+# Language dependency caches
+node_modules/
+.next/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+
+# Editor and OS files
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
