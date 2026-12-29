@@ -2,7 +2,7 @@
 
 Vora OS is an independent Linux desktop operating system in development. It builds on Debian Stable with a custom desktop experience intended for everyday use, from older hardware to modern workstations.
 
-The aim is simple: a responsive desktop that feels good to use without sacrificing the flexibility of Linux.
+The aim is simple: a responsive desktop that feels good to use without sacrificing the flexibility of Linux and maintaining simplicity for new users!
 
 ## Status
 
